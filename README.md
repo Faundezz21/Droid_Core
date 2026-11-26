@@ -1,8 +1,14 @@
-# DroidCore ADB
+<p align="center">
+  <img src="assets/img/logo.svg" width="96" alt="DroidCore ADB Logo">
+</p>
 
-Aplicación de escritorio para Windows (sin root) que permite optimizar teléfonos Android conectados por USB en segundos.
+<h1 align="center">DroidCore ADB</h1>
 
-Desarrollado por **Faundezz21**.
+<p align="center">
+  Aplicación de escritorio para Windows (sin root) que permite optimizar teléfonos Android conectados por USB en segundos.
+  <br>
+  Desarrollado por <strong>Faundezz21</strong>.
+</p>
 
 ## Características
 
