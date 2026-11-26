@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d222c"/>
+      <stop offset="100%" stop-color="#070d16"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="18" y1="14" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Hex/Rounded Shield -->
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#shieldBg)" stroke="url(#ringGrad)" stroke-width="2"/>
+
+  <!-- Inner Subtle Tech Ring -->
+  <circle cx="32" cy="32" r="20" stroke="#22d3ee" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Android Antennas -->
+  <line x1="24" y1="15" x2="27" y2="20" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+  <line x1="40" y1="15" x2="37" y2="20" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Geometric DroidCore Emblem (D + Bolt) -->
+  <path d="M21 22C21 20.3431 22.3431 19 24 19H33C40.1797 19 46 24.8203 46 32C46 39.1797 40.1797 45 33 45H24C22.3431 45 21 43.6569 21 42V22Z"
+        stroke="url(#coreGrad)" stroke-width="2.6" fill="#0b1d26" fill-opacity="0.7" filter="url(#neonGlow)"/>
+
+  <!-- Inner Turbo Bolt -->
+  <path d="M34.5 23L26.5 33H32L30 41L38.5 30.5H33L34.5 23Z" fill="url(#coreGrad)" filter="url(#neonGlow)"/>
+</svg>
